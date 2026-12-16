@@ -1,0 +1,30 @@
+name: Bug
+description: Report behaviour that differs from what it should be.
+labels:
+  - astack:bug
+body:
+  - type: textarea
+    id: what-happens
+    attributes:
+      label: What happens
+    validations:
+      required: true
+  - type: textarea
+    id: what-should-happen
+    attributes:
+      label: What should happen
+    validations:
+      required: true
+  - type: textarea
+    id: steps-to-reproduce
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Development or production, version or commit, logs.
+    validations:
+      required: true
